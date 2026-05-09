@@ -11,6 +11,7 @@ html,body{
 
 .main{
     width:100%;
+    background-color: black;
 }
 
 .hero{
@@ -40,7 +41,7 @@ html,body{
     font-size: 10vw;
     font-weight: 900;
     line-height: 1;
-    opacity: 0.75;
+    opacity: 0.6;
 }
 .heading #secondH1{
     margin-left: 230px;
@@ -66,10 +67,10 @@ html,body{
 }
 
 .smallHeading h5{
-    margin-top: 10x;
+    margin-top: 10px;
     text-align: right;
     padding-right: 40px;
-    font-size: 1.2vw;
+    font-size: 1.1vw;
     font-weight: 900;
 }
 
@@ -80,7 +81,7 @@ html,body{
     margin: 25px;
     position: absolute;
     bottom: 5px;
-    width: 95%;
+    width: 97%;
     
 }
 
@@ -108,9 +109,10 @@ html,body{
 }
 
 .secondPage{
+    padding-top: 200px;
     padding-right: 10vw;
     width: 100%;
-    height: 100vh;
+    /* height: 100vh; */
     background-color: black;
     color: white;
 }
@@ -120,11 +122,9 @@ html,body{
     border-top : 1px solid grey;
     padding: 3.5vw 0vw 3.5vw 2.5vw;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    position: relative;
-
-
+    justify-content: space-between;
+    
 }
 
 .listElemt h1{
@@ -142,4 +142,44 @@ html,body{
     position: absolute;
     z-index: 666;
     height: 125%;
+}
+
+.about{
+    padding: 10vw 12vw 10vw 0 ;
+    width: 100%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding-left: 30vw;
+}
+
+.aboutTxt{
+    width: 25rem;
+    
+}
+
+.aboutTxt h5 {
+    opacity: 0.7;
+    margin-bottom: 10px;
+    font-weight: 900;
+}
+
+.aboutTxt p{
+    line-height: 1.5;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+.aboutImage img{
+    width: 200px;
+}
+
+.aboutTxt a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border: 1px solid white;
+    border-radius: 100px;
+    font-size: 15px;
 }
